@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Flashcards — Les phrases de la journée</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "Segoe UI", Arial, sans-serif; background: #f5f5f5; padding: 20px; }
+  h1 { text-align: center; color: #2c3e50; margin-bottom: 12px; }
+  .intro { text-align: center; color: #555; margin-bottom: 20px; font-size: 0.95rem; max-width: 720px; margin-left: auto; margin-right: auto; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; max-width: 900px; margin: 0 auto; }
+  .card::before { content: ""; position: absolute; inset: -8px; border: 1px dashed #d4d4d4; pointer-events: none; }
+  @media print { .grid { grid-template-columns: repeat(2, 1fr); gap: 8mm; } body { padding: 8mm; background:#fff; }
+                 .card { box-shadow: none; }
+                 .card::before { inset: calc(-4mm - 2px); border-color: #b0b0b0; } }
+  .card { position: relative; background: #fff; border: 2px solid #e8912d; border-radius: 14px; padding: 16px 12px; text-align: center;
+          page-break-inside: avoid; break-inside: avoid; box-shadow: 2px 2px 8px rgba(0,0,0,0.08); }
+  .pic { font-size: 3.4rem; line-height: 1.2; margin-bottom: 8px; }
+  .word { font-size: 1.35rem; font-weight: 700; color: #2c3e50; margin-bottom: 8px; }
+  .phrase { font-size: 0.9rem; color: #555; }
+  .moment { display: inline-block; margin-top: 6px; font-size: 0.8rem; color: #e8912d; font-weight: 600; }
+  .back { display: block; max-width: 900px; margin: 0 auto 18px; color: #2e4a2e; text-decoration: none; font-weight: 600; }
+</style>
+</head>
+<body>
+<a class="back" href="index.html">← Retour à la page principale</a>
+<h1>Flashcards — Les phrases de la journée</h1>
+<p class="intro">7 phrases de routine pour Alex. Imprimer en A4, découper. Le but : l'enfant <b>dit la phrase à voix haute</b>, pas seulement la montre. On peut cacher le texte et demander de deviner la phrase depuis l'image.</p>
+
+<div class="grid">
+  <div class="card"><div class="pic">🌞🛏️</div><div class="word">Je me lève.</div><div class="phrase">se lever</div><span class="moment">le matin</span></div>
+  <div class="card"><div class="pic">🥣🍎</div><div class="word">Je prends mon petit déjeuner.</div><div class="phrase">prendre le petit déjeuner</div></div>
+  <div class="card"><div class="pic">🪥😁</div><div class="word">Je me brosse les dents.</div><div class="phrase">se brosser les dents</div></div>
+  <div class="card"><div class="pic">👕👖</div><div class="word">Je m'habille.</div><div class="phrase">s'habiller</div><span class="moment">le matin</span></div>
+  <div class="card"><div class="pic">🎒🏫</div><div class="word">Je vais à l'école.</div><div class="phrase">aller à l'école</div></div>
+  <div class="card"><div class="pic">📖✨</div><div class="word">Je lis une histoire.</div><div class="phrase">lire une histoire</div></div>
+  <div class="card"><div class="pic">🌙🛌</div><div class="word">Je me couche.</div><div class="phrase">se coucher</div><span class="moment">le soir</span></div>
+</div>
+
+</body>
+</html>
